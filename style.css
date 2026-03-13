@@ -1,0 +1,204 @@
+/*
+Theme Name: My New Theme
+Theme URI: http://localhost
+Author: Andreea
+Description: O tema WordPress simpla, moderna si curata.
+Version: 1.0
+License: GNU General Public License v2 or later
+Text Domain: my_new_theme
+*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #222;
+    background-color: #f8f9fb;
+}
+
+a {
+    color: #6c4cff;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: #4b2fd1;
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header */
+.site-header {
+    background: #ffffff;
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.site-title {
+    font-size: 28px;
+    font-weight: bold;
+    color: #222;
+}
+
+.site-description {
+    font-size: 14px;
+    color: #666;
+    margin-top: 5px;
+}
+
+/* Navigation */
+.main-navigation {
+    margin-top: 15px;
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.main-navigation a {
+    font-weight: 500;
+    color: #333;
+}
+
+.main-navigation a:hover {
+    color: #6c4cff;
+}
+
+/* Main content */
+.site-main {
+    padding: 40px 0;
+}
+
+.post,
+.page {
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.entry-title {
+    font-size: 30px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.entry-meta {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.entry-content p {
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+button,
+input[type="submit"],
+.wp-block-button__link {
+    background: #6c4cff;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.wp-block-button__link:hover {
+    background: #4b2fd1;
+}
+
+/* Sidebar */
+.widget-area {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.widget {
+    margin-bottom: 25px;
+}
+
+.widget-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+/* Footer */
+.site-footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+}
+
+.site-footer a {
+    color: #b8a8ff;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+}
+
+/* Forms */
+input[type="text"],
+input[type="email"],
+input[type="search"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-navigation ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .entry-title {
+        font-size: 24px;
+    }
+
+    .site-title {
+        font-size: 24px;
+    }
+}
